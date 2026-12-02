@@ -1,0 +1,5 @@
+cfg.php
+admin/cfg_admin.php
+*.log
+vendor/*
+!vendor/jquery-4.0.0.min.js
