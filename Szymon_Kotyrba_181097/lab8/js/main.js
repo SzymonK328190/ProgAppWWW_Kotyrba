@@ -59,7 +59,7 @@ function setTheme(new_theme) {
     document.documentElement.setAttribute("data-theme", new_theme);
     localStorage.setItem("saved-theme", new_theme)
     const is_dark = new_theme === 'dark' ? true : false;
-    theme_toggle.setAttribute('aria-pressed', is_dark);
+    if (theme_toggle != null) theme_toggle.setAttribute('aria-pressed', is_dark);
 }
 
 function toggleTheme() {
